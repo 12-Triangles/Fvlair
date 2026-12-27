@@ -1,7 +1,11 @@
 <div class="quick-links-flair">
   <a class="footer-link" href="/how-to-flair">How to Flair</a>
   &nbsp;&nbsp;✨&nbsp;&nbsp;
+  <a class="footer-link" href="/support">Support</a>
+  &nbsp;&nbsp;✨&nbsp;&nbsp;
   <a class="footer-link" href="/terms">Terms of Service</a>
+  &nbsp;&nbsp;✨&nbsp;&nbsp;
+  <a class="footer-link" href="/terms#privacyPolicy">Privacy Policy</a>
 </div>
 <br />
 <div class="small-logo">

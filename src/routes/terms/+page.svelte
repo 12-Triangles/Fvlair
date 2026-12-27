@@ -1,8 +1,16 @@
 <script>
   import { onMount } from "svelte";
+  import PrivacyNotice from "../../components/privacyNotice.svelte";
 
   onMount(() => {
-    window.scrollTo(0, 0);
+    // The page is drawn in the browser, so a link to #privacyPolicy can't find
+    // its section until now
+    const section = document.getElementById(window.location.hash.slice(1));
+    if (section) {
+      section.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
   });
 </script>
 
@@ -1014,6 +1022,7 @@
   <div class="title" id="privacyPolicy">Privacy Policy</div>
 
   <div>Effective June 3, 2021</div>
+  <PrivacyNotice />
   <br />
   <br />
   <br />
@@ -1531,6 +1540,8 @@
     font-size: 48px;
     font-weight: 800;
     margin-top: 126px;
+    /* Keeps the heading clear of the fixed menu bar */
+    scroll-margin-top: 66px;
   }
 
   .section {
